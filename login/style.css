@@ -2,7 +2,7 @@ html, body {
     margin: 0;
     padding: 0;
     height: 100%;
-    overflow: hidden; /* 🔒 blokuje przewijanie */
+    overflow: hidden;
 }
 
 body {
@@ -18,7 +18,6 @@ body {
     align-items: center;
 }
 
-/* 🟦 Kontener logowania/rejestracji */
 .login_background {
     background: rgba(255, 255, 255, 0.15);
     padding: 40px 50px;
@@ -34,7 +33,6 @@ body {
     box-shadow: 0 0 40px rgba(255, 255, 255, 0.25);
 }
 
-/* 🔗 Linki (login/rejestracja) */
 .href_register_login {
     display: inline-block;
     background-color: rgba(15, 128, 204, 0.15);
@@ -52,7 +50,6 @@ body {
     transform: scale(1.08);
 }
 
-/* 🔤 Pola tekstowe */
 .input_class {
     background-color: rgba(255, 255, 255, 0.5);
     color: #000;
@@ -72,7 +69,6 @@ body {
     box-shadow: 0 0 10px rgba(15, 128, 204, 0.6);
 }
 
-/* 🔘 Przycisk */
 .button_class {
     background-color: rgb(10, 80, 209);
     color: whitesmoke;
@@ -91,3 +87,4 @@ body {
     background-color: rgb(20, 100, 240);
     box-shadow: 0 8px 25px rgba(10, 80, 209, 0.4);
 }
+
