@@ -1,0 +1,93 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    overflow: hidden; /* 🔒 blokuje przewijanie */
+}
+
+body {
+    color: whitesmoke;
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url("/img/tlo.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* 🟦 Kontener logowania/rejestracji */
+.login_background {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 40px 50px;
+    border-radius: 25px;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 0 25px rgba(255, 255, 255, 0.15);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.login_background:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 40px rgba(255, 255, 255, 0.25);
+}
+
+/* 🔗 Linki (login/rejestracja) */
+.href_register_login {
+    display: inline-block;
+    background-color: rgba(15, 128, 204, 0.15);
+    color: #062B5C;
+    border-radius: 14px;
+    padding: 10px 20px;
+    font-weight: bold;
+    text-decoration: none;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+}
+
+.href_register_login:hover {
+    background-color: rgba(15, 128, 204, 0.6);
+    transform: scale(1.08);
+}
+
+/* 🔤 Pola tekstowe */
+.input_class {
+    background-color: rgba(255, 255, 255, 0.5);
+    color: #000;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 25px;
+    margin: 10px 0;
+    width: 220px;
+    font-size: 15px;
+    outline: none;
+    transition: all 0.25s ease;
+    box-shadow: 0 0 0 rgba(0, 0, 0, 0);
+}
+
+.input_class:focus {
+    transform: scale(1.05);
+    box-shadow: 0 0 10px rgba(15, 128, 204, 0.6);
+}
+
+/* 🔘 Przycisk */
+.button_class {
+    background-color: rgb(10, 80, 209);
+    color: whitesmoke;
+    border: none;
+    border-radius: 25px;
+    padding: 10px 25px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(10, 80, 209, 0.3);
+}
+
+.button_class:hover {
+    transform: scale(1.08);
+    background-color: rgb(20, 100, 240);
+    box-shadow: 0 8px 25px rgba(10, 80, 209, 0.4);
+}
